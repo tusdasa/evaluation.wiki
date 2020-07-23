@@ -82,6 +82,12 @@ rabbitmq-plugins.bat enable rabbitmq_management #开启rabbitmq web控制台
 
 
 
+![添加用户](https://raw.githubusercontent.com/wiki/tusdasa/evaluation/images/addmquser.png)
+
+![配置权限](https://raw.githubusercontent.com/wiki/tusdasa/evaluation/images/configpermissions.png)
+
+
+
 ## MyCat
 
 修改`conf/server.xml`
@@ -188,6 +194,10 @@ rabbitmq-plugins.bat enable rabbitmq_management #开启rabbitmq web控制台
 ```
 
 配置dns为`127.0.0.1`
+
+
+
+![DNS配置](https://raw.githubusercontent.com/wiki/tusdasa/evaluation/images/dns.png)
 
 
 
