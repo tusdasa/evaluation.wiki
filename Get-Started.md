@@ -43,6 +43,14 @@ git clone https://github.com/tusdasa/evaluation.git
 {"_id":{"$numberInt":"1"},"_class":"net.tusdasa.evaluation.entity.Right","firstKpiId":[{"$numberInt":"5"}],"secondKpiId":[{"$numberInt":"28"},{"$numberInt":"29"},{"$numberInt":"30"},{"$numberInt":"31"},{"$numberInt":"32"},{"$numberInt":"33"},{"$numberInt":"34"}],"thirdKpiId":[{"$numberInt":"1"},{"$numberInt":"2"},{"$numberInt":"3"},{"$numberInt":"4"},{"$numberInt":"5"},{"$numberInt":"6"},{"$numberInt":"7"},{"$numberInt":"8"},{"$numberInt":"9"},{"$numberInt":"10"},{"$numberInt":"11"},{"$numberInt":"12"},{"$numberInt":"13"},{"$numberInt":"14"},{"$numberInt":"15"},{"$numberInt":"16"},{"$numberInt":"17"},{"$numberInt":"18"},{"$numberInt":"19"},{"$numberInt":"20"}]}
 {"_id":{"$numberInt":"3"},"_class":"net.tusdasa.evaluation.entity.Right","firstKpiId":[{"$numberInt":"4"}],"secondKpiId":[{"$numberInt":"25"},{"$numberInt":"26"},{"$numberInt":"27"},{"$numberInt":"35"},{"$numberInt":"36"},{"$numberInt":"38"}],"thirdKpiId":[{"$numberInt":"21"},{"$numberInt":"22"},{"$numberInt":"23"},{"$numberInt":"24"},{"$numberInt":"25"},{"$numberInt":"26"},{"$numberInt":"27"},{"$numberInt":"28"},{"$numberInt":"29"},{"$numberInt":"30"},{"$numberInt":"31"},{"$numberInt":"33"},{"$numberInt":"34"}]}
 ```
+可使用MongoDB Compass图形工具导入
+
+![创建数据库和集合](https://raw.githubusercontent.com/wiki/tusdasa/evaluation/images/000005.png)
+
+将上面的json保持在一个名为`right.json`的文件中
+
+![导入数据](https://raw.githubusercontent.com/wiki/tusdasa/evaluation/images/000006.png)
+![导入结果](https://raw.githubusercontent.com/wiki/tusdasa/evaluation/images/000007.png)
 
 
 
