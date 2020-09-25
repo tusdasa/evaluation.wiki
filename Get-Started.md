@@ -15,6 +15,14 @@ git clone https://github.com/tusdasa/evaluation.git
 | Maven  | 3.6.3     |
 | JDK    | 1.8.0.241 |
 
+配置`BUILD_DIR`环境变量
+```
+> set BUILD_DIR=E:\Project\evaluation\build
+> package.bat #打包
+> release.bat #拷贝到BUILD_DIR的目录
+```	
+可在BUILD_DIR环境变量所在的目录得到当前日期的文件夹，包含了所有的jar包
+
 # 运行
 
 > 运行环境
@@ -84,7 +92,7 @@ git clone https://github.com/tusdasa/evaluation.git
 rabbitmq-plugins.bat enable rabbitmq_management #开启rabbitmq web控制台
 ```
 
-打开[**http://localhost:15672/ **](http://localhost:15672/) 用户名和密码（默认为guest） 
+打开[http://localhost:15672/](http://localhost:15672/) 用户名和密码（默认为guest） 
 
 添加用户`evaluation`密码`123456`
 
@@ -107,7 +115,7 @@ rabbitmq-plugins.bat enable rabbitmq_management #开启rabbitmq web控制台
 </user>
 ```
 
-修改``conf/schema.xml` （主从）
+修改`conf/schema.xml` （主从）
 
 ```xml
 <?xml version="1.0"?>
@@ -210,6 +218,6 @@ rabbitmq-plugins.bat enable rabbitmq_management #开启rabbitmq web控制台
 
 
 ## Openresty
-
-见项目目录下openresty复制配置文件替换即可
-
+下载openresty，并用项目目录下openresty复制配置文件替换或者直接下载已经打包的openresty(内置了打包的前端工程)[openresty](https://github.com/tusdasa/evaluation/releases)
+## 运行服务
+将`start.bat`复制在打包的jar目录(BUILD_DIR环境变量所在的目录)。运行即可顺序启动服务。
